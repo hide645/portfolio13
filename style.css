@@ -1,0 +1,53 @@
+header{
+  background: black;
+  color: white;
+  padding: 20px;
+}
+section{
+  padding: 50px 20px;
+}
+
+h2{
+  font-size: 36px;
+  padding-bottom: 10px;
+  border-bottom: 5px solid skyblue;
+  margin-bottom: 20px;
+}
+p{
+  margin-bottom: 20px;
+}
+a{
+  display: inline-block;
+  background: tan;
+  padding: 20px 80px;
+  margin-bottom: 20px;
+}
+figure{
+  width: 800px;
+  height: 400px;
+  background: skyblue;
+}
+
+/*ここからがふわっとさせるために入れるCSS*/
+.fade-in{
+  opacity: 0;
+  transition-duration: 2000ms;
+  transition-property: opacity, transform;
+  transform: translate(-70px, 0);
+}
+.fade-top{
+  transform: translate(0, -70px);
+}
+.fade-bottom{
+  transform: translate(0, 70px);
+}
+.fade-left{
+  transform: translate(70px, 0px);
+}
+.fade-right{
+  transform: translate(-70px, 0px);
+}
+.scroll-in{
+  opacity: 1;
+  transform: translate(0,0);
+}
